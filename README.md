@@ -1,4 +1,16 @@
 # risdr
+
+<!-- download-monitoring: start -->
+[![Weekly CRAN downloads](https://cranlogs.r-pkg.org/badges/last-week/risdr)](https://cran.r-project.org/package=risdr)
+[![Monthly CRAN downloads](https://cranlogs.r-pkg.org/badges/risdr)](https://cran.r-project.org/package=risdr)
+[![Total CRAN downloads](https://cranlogs.r-pkg.org/badges/grand-total/risdr)](https://cran.r-project.org/package=risdr)
+[![GitHub release downloads](https://img.shields.io/github/downloads/ilovemaths/risdr/total)](https://github.com/ilovemaths/risdr/releases)
+[![GitHub stars](https://img.shields.io/github/stars/ilovemaths/risdr)](https://github.com/ilovemaths/risdr)
+[![GitHub forks](https://img.shields.io/github/forks/ilovemaths/risdr)](https://github.com/ilovemaths/risdr/forks)
+
+[Historical download statistics](https://github.com/ilovemaths/R-package-download-tracker)
+<!-- download-monitoring: end -->
+
 [![CRAN status](https://www.r-pkg.org/badges/version/risdr)](https://CRAN.R-project.org/package=risdr)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21728850.svg)](https://doi.org/10.5281/zenodo.21728850)
 
