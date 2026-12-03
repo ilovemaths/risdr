@@ -69,11 +69,11 @@ one <- run_one_simulation(
 
 one
 #>     n  p true_d selected_d rho sigma            model sdr_method cov_method
-#> 1 100 20      2          1 0.6     1 linear_quadratic         dr        oas
-#>   selector subspace_distance    RMSE      MAE    MAPE         R2 Adjusted_R2
-#> 1   cicomp          1.320158 2.18873 1.490271 314.531 0.04857807  0.03886969
+#> 1 100 20      2          2 0.6     1 linear_quadratic         dr        oas
+#>   selector subspace_distance     RMSE      MAE     MAPE        R2 Adjusted_R2
+#> 1   cicomp          1.640698 1.733253 1.322733 251.3528 0.1846623   0.1678512
 #>   Correlation
-#> 1   0.4162502
+#> 1   0.4368583
 ```
 
 Subspace distance is the Frobenius distance between the projection
@@ -109,22 +109,22 @@ small_study <- run_risdr_simulation(
 summarise_simulation(small_study)
 #>   rho sdr_method cov_method subspace_distance     RMSE      MAE          R2
 #> 1 0.3         dr        oas          1.525298 1.993248 1.530878  0.09422162
-#> 2 0.8         dr        oas          1.451363 1.888500 1.375991 -0.03539802
+#> 2 0.8         dr        oas          1.569052 1.861169 1.324028 -0.01687928
 #> 3 0.3        sir        oas          1.591776 1.945704 1.443395  0.10572643
-#> 4 0.8        sir        oas          1.790102 2.210610 1.578302 -0.01912106
+#> 4 0.8        sir        oas          1.692530 2.307128 1.702013 -0.14367773
 #> 5 0.3         dr      ridge          1.765966 2.158093 1.659933 -0.14241246
-#> 6 0.8         dr      ridge          1.538678 2.200191 1.639793  0.19368471
+#> 6 0.8         dr      ridge          1.622376 2.227228 1.666811  0.17270047
 #> 7 0.3        sir      ridge          1.680301 1.755262 1.372652  0.05101130
-#> 8 0.8        sir      ridge          1.701325 2.063218 1.474070  0.01778571
-#>     Adjusted_R2 Correlation
-#> 1  0.0576814062  0.35614342
-#> 2 -0.0486723583  0.38306151
-#> 3  0.0942613855  0.35977379
-#> 4 -0.0383973649  0.29618806
-#> 5 -0.1652264152  0.01675292
-#> 6  0.1768756718  0.47358402
-#> 7  0.0388447801  0.40795067
-#> 8 -0.0005688661  0.36378528
+#> 8 0.8        sir      ridge          1.596160 2.067682 1.492275  0.03869417
+#>   Adjusted_R2 Correlation
+#> 1  0.05768141  0.35614342
+#> 2 -0.02991619  0.40394234
+#> 3  0.09426139  0.35977379
+#> 4 -0.15834027  0.24741951
+#> 5 -0.16522642  0.01675292
+#> 6  0.15544708  0.43099256
+#> 7  0.03884478  0.40795067
+#> 8  0.02636974  0.37211221
 ```
 
 The thesis simulations use substantially more replications. Small values

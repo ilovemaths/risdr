@@ -2,6 +2,8 @@
 
 ## risdr 0.4.0
 
+CRAN release: 2026-10-12
+
 ### Sparse and survival SDR
 
 - Added
